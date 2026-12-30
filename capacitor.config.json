@@ -1,0 +1,19 @@
+{
+  "appId": "com.medclinic.fdt.reanimation",
+  "appName": "WARAKA",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0f172a"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#0f172a",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

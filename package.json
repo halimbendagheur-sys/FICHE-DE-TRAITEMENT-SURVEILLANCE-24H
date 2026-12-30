@@ -1,0 +1,21 @@
+{
+  "name": "fdt-reanimation-mobile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FDT Réanimation 24h — Projet Capacitor Android (.APK) et iOS (.IPA)",
+  "scripts": {
+    "cap:sync": "npx cap sync",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
